@@ -1,0 +1,21 @@
+# OMC / Claude
+.claude/
+.omc
+
+# Models & Cache
+.cache/
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
